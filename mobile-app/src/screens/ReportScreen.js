@@ -186,9 +186,10 @@ const styles = StyleSheet.create({
     color: '#000',
   },
   headerText: {
-    fontSize: 20,
+    fontSize: 30,
     fontWeight: 'bold',
-    color: '#333',
+    color: 'orange',
+    
   },
   imageContainer: {
     backgroundColor: '#fff',
@@ -227,6 +228,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: 'bold',
     marginBottom: 10,
+    
   },
   dropdown: {
     borderWidth: 1,
